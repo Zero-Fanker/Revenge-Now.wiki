@@ -5,10 +5,4 @@
 
 [![](https://gitee.com/Zero_Fanker/Revenge-Now-Wiki/raw/master/LOGO_MODDB.jpg)](https://www.moddb.com/mods/revenge-now)
 
-### [最新发布信息](./Publishment)
-
-### [常见问题指南](./常见问题指南)
-
-### [复仇时刻资料](./复仇时刻资料)
-
-### [复仇时刻导航](./链接导航)
+请移步至官网 <home.revengenow.top>
