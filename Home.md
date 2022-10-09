@@ -5,4 +5,4 @@
 
 [![](https://gitee.com/Zero_Fanker/Revenge-Now-Wiki/raw/master/LOGO_MODDB.jpg)](https://www.moddb.com/mods/revenge-now)
 
-请移步至官网 <home.revengenow.top>
+请移步至官网 <https://home.revengenow.top>
