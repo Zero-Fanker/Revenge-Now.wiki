@@ -1,1 +1,1 @@
-请移步至 <https://revengenowstudio.github.io/docs/#/Publishment>
+请移步至 <https://home.revengenow.top/#/Publishment>
